@@ -1,0 +1,5 @@
+{
+  "name": "ReactCraft",
+  "description": "A web-based Voxel sandbox game inspired by Minecraft. Features procedural terrain, first-person physics, block building/breaking, and inventory management.",
+  "requestFramePermissions": []
+}
